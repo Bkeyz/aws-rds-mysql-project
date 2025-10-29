@@ -26,3 +26,4 @@ All records were stored and retrieved from the cloud.
 
 NOTES:
 This project showcases AWS RDS integration, database design, and cloud data management.
+
