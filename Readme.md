@@ -1,29 +1,44 @@
-PROJECT: AWS RDS Cloud Database Practical – Bkeyz Student Portal  
-AUTHOR: Shofolahan Bolaji David (Bkeyz)  
-DATE: [Insert today’s date]  
+# ☁️ AWS RDS Cloud Database Project
 
-OVERVIEW:
-This project demonstrates how to build, connect, and manage a cloud-hosted MySQL database using Amazon RDS.
+**Author:** Shofolahan Bolaji David *(Bkeyz)*  
+**Date:** October 29, 2025  
 
-STEPS COMPLETED:
-1. Created an RDS instance (MySQL) in AWS  
-2. Configured VPC Security Group for remote access  
-3. Connected to the RDS instance via MySQL Workbench  
-4. Created and managed a database named 'bkeyz-student-portal'  
-5. Created a 'students' table with columns: ID, Name, Email, Photo_URL, Course, Registration_Date  
-6. Inserted, updated, and queried records using SQL commands  
+---
 
-SQL OPERATIONS DEMONSTRATED:
-- CREATE DATABASE  
-- CREATE TABLE  
-- INSERT INTO  
-- UPDATE  
-- SELECT  
+## 📘 Overview
+This project demonstrates how to create and manage a **cloud-based MySQL database** using **Amazon RDS**.  
+It also connects the RDS instance to **MySQL Workbench** for performing real SQL operations.
 
-RESULT:
-Successfully connected and managed data on an AWS RDS MySQL instance.
-All records were stored and retrieved from the cloud.
+---
 
-NOTES:
-This project showcases AWS RDS integration, database design, and cloud data management.
+## ⚙️ Steps Completed
+1. ✅ Created an RDS MySQL instance on AWS.  
+2. ✅ Configured inbound rules in the Security Group for MySQL (port 3306).  
+3. ✅ Connected to RDS via MySQL Workbench.  
+4. ✅ Created and queried a database `bkeyz-student-portal`.  
+5. ✅ Inserted and updated student records with profile photos hosted in **AWS S3**.  
+6. ✅ Exported the database and uploaded project files to **GitHub**.
 
+---
+
+## 🧠 SQL Operations Performed
+- `CREATE DATABASE`
+- `CREATE TABLE`
+- `INSERT INTO`
+- `UPDATE`
+- `SELECT`
+- `ALTER TABLE`
+
+---
+
+## 🧾 Sample SQL Code
+
+```sql
+CREATE TABLE students (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(50),
+  email VARCHAR(100),
+  photo_url VARCHAR(255),
+  course VARCHAR(100),
+  registration_date DATE
+);
